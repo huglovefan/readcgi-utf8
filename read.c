@@ -2004,6 +2004,8 @@ int main(void)
 	}
 #endif
 #endif
+	zz_init_parent_link();
+	zz_init_cgi_path();
 
 	/*  終了処理登録 */
 	atexit(atexitfunc);
