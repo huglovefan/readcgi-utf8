@@ -838,9 +838,15 @@ Break:
 	This->rest -= bufp - *This->buffers;
 	*++This->buffers = bufp;
 	
-	/* 区切り末の空白を削除 */
-	if (*p == ' ')
-		++p;
+	/* 区切り直後の空白を削除 */
+	if (*p == ' ') {
+#ifdef	TYPE_TERI
+		if (!(*(p+1) == '<' && *(p+2) == '>'))
+#else
+		if (!(*(p+1) == ','))
+#endif
+			++p;
+	}
 	return p;
 }
 
