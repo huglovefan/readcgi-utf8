@@ -69,7 +69,7 @@
  * 投稿日ラベル
  */
 #ifdef CUT_DATE_STRING
-#define R2CH_HTML_DATE ""
+#define R2CH_HTML_DATE "："
 #else
 #define R2CH_HTML_DATE "投稿日："
 #endif
