@@ -445,7 +445,7 @@ static int rewrite_href(char **dp,		/* 書き込みポインタ */
 				mst = (st - 1) / CHUNK_NUM;
 				mto = (to - 1) / CHUNK_NUM;
 
-				if (mst == mto) {
+				if (mst == mto && (st != 1 || to != 1) ) {
 					/* chunk範囲 */
 					mst = 1 + CHUNK_NUM * mst;
 					mto = CHUNK_NUM * (mto + 1);
