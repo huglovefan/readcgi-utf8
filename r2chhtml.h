@@ -501,6 +501,9 @@
 #define R2CH_HTML_NEW(path) ¥
 	" <a href=" path ">未読</a>"
 
+#define R2CH_HTML_NEW_I(path) ¥
+	" <a href=" path ">新着</a>"
+
 /*
  * FOOTER
  * (FORM? , FOOTER) | FORM_IMODE
