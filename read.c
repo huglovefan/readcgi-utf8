@@ -496,7 +496,7 @@ static int rewrite_href(char **dp,		/* 書き込みポインタ */
 #ifdef CREATE_NAME_ANCHOR
 				d += sprintf(d, "#%d\">", st);
 #else
-				d += sprintf(d, "\">);
+				d += sprintf(d, "\">");
 #endif
 
 			}
